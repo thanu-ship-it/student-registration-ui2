@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="app-shell">
+        <header class="hero-header">
+            <div class="hero-inner">
+                <h1 class="hero-title">Student Registration</h1>
+                <p class="hero-subtitle">Fill out the form below to apply</p>
+            </div>
+        </header>
+
+        <main class="page-main">
+            <section class="card form-card">
+                <form id="registrationForm" action="process.php" method="POST" novalidate>
+                    <div class="field-group">
+                        <label for="first_name">First Name <span class="required">*</span></label>
+                        <input type="text" id="first_name" name="first_name" placeholder="John">
+                        <small class="error" id="err_first_name"></small>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="last_name">Last Name <span class="required">*</span></label>
+                        <input type="text" id="last_name" name="last_name" placeholder="Doe">
+                        <small class="error" id="err_last_name"></small>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="email">Email Address <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="john.doe@example.com">
+                        <small class="error" id="err_email"></small>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="phone">Phone Number <span class="required">*</span></label>
+                        <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number">
+                        <small class="error" id="err_phone"></small>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="dob">Date of Birth <span class="required">*</span></label>
+                        <input type="date" id="dob" name="dob">
+                        <small class="error" id="err_dob"></small>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="course">Select Course <span class="required">*</span></label>
+                        <select id="course" name="course">
+                            <option value="">Choose a course...</option>
+                            <option value="Web Development">Web Development</option>
+                            <option value="Data Science">Data Science</option>
+                            <option value="Cloud Computing">Cloud Computing</option>
+                            <option value="Cyber Security">Cyber Security</option>
+                            <option value="AI & Machine Learning">AI &amp; Machine Learning</option>
+                        </select>
+                        <small class="error" id="err_course"></small>
+                    </div>
+
+                    <div class="field-group">
+                        <span class="field-label">Gender <span class="required">*</span></span>
+                        <div class="radio-row">
+                            <label class="radio-pill">
+                                <input type="radio" name="gender" value="Male">
+                                <span>Male</span>
+                            </label>
+                            <label class="radio-pill">
+                                <input type="radio" name="gender" value="Female">
+                                <span>Female</span>
+                            </label>
+                            <label class="radio-pill">
+                                <input type="radio" name="gender" value="Other">
+                                <span>Other</span>
+                            </label>
+                        </div>
+                        <small class="error" id="err_gender"></small>
+                    </div>
+
+                    <div class="field-group inline-checkbox">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="terms" name="terms">
+                            <span>I agree to the terms and conditions</span>
+                        </label>
+                        <small class="error" id="err_terms"></small>
+                    </div>
+
+                    <div class="actions">
+                        <button type="submit" class="btn-primary">Submit Application</button>
+                    </div>
+                </form>
+            </section>
+
+            <footer class="page-footer">
+                <p>vinayaka-v464.github.io · Demo registration form</p>
+            </footer>
+        </main>
+    </div>
+</body>
+</html>
